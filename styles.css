@@ -1,6 +1,6 @@
 
 :root{
-  --bg:#22201f; --ink:#171717; --muted:#908d89; --line:#2a2826; --card:#fffaf3; --accent:#e85d2a; --accent2:#1f6f68;
+  --bg:#22201f; --ink:#468a86; --muted:#908d89; --line:#2a2826; --card:#5a5652; --accent:#e85d2a; --accent2:#435e5c;
   --shadow: 0 24px 80px rgba(23,23,23,.10);
 }
 *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;font-family:Inter,system-ui,sans-serif;background:var(--bg);color:var(--ink);overflow-x:hidden}
@@ -25,7 +25,7 @@ a{color:inherit;text-decoration:none} img{width:100%;height:100%;object-fit:cove
 }
 .section-grid{display:grid;grid-template-columns:minmax(18px,1fr) minmax(0,1180px) minmax(18px,1fr)}
 .section-grid>*{grid-column:2}.hero{min-height:82vh;padding:54px 0 54px;align-content:center}
-.eyebrow,.section-kicker{font-size:18px;text-transform:uppercase;letter-spacing:.16em;color:var(--accent2);font-weight:800;margin-left:10px}
+.eyebrow,.section-kicker{font-size:18px;text-transform:uppercase;letter-spacing:.16em;color:var(--muted);font-weight:800;margin-left:10px}
 .hero h1,.work h2, .about h2,.contact h2{font-family:'Space Grotesk',sans-serif;;font-size:clamp(42px,10vw,68px);line-height:1.2;letter-spacing:-.05em;margin:22px 0;max-width:1260px}
 .hero h1{color:#468a86;display:flex;flex-direction:column;gap:12px;line-height:0.9;margin-bottom:24px;letter-spacing:-.03em}
 .hero-title-break{display:block;height:12px}
@@ -33,8 +33,8 @@ a{color:inherit;text-decoration:none} img{width:100%;height:100%;object-fit:cove
 .hero-copy{max-width:760px;font-size:clamp(18px,2vw,25px);line-height:1.45;color:var(--muted)}
 .hero-actions,.hero-meta,.contact-links{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
 .button{padding:14px 20px;border-radius:999px;border:1px solid var(--ink);font-weight:700}
-.button.primary{background:#000000;color:#2e6e69; border-color:#2e6e69;}.button.primary:hover{transform:translateY(-2px); color:#888b8b; border-color:#888b8b;}
-.button.secondary{background:#000000;color:#2e6e69; border-color:#2e6e69;}.button.secondary:hover{transform:translateY(-2px); color:#888b8b; border-color:#888b8b;}
+.button.primary{background:#000000;color:#2e6e69; border-color:#2e6e69;}.button.primary:hover{transform:translateY(-2px); color:#8e6b56; border-color:#8e6b56;}
+.button.secondary{background:#000000;color:#2e6e69; border-color:#2e6e69;}.button.secondary:hover{transform:translateY(-2px); color:#8e6b56; border-color:#8e6b56;}
 .hero-meta{color:var(--muted);font-size:14px}
 .hero-meta>*{padding-right:14px;border-right:1px solid var(--line)}
 .hero-meta>*:last-child{border-right:0}
@@ -84,7 +84,7 @@ a{color:inherit;text-decoration:none} img{width:100%;height:100%;object-fit:cove
 }
 
 
-.marquee{border-block:1px solid var(--line);overflow:hidden;background:#333131;color:#f6f0e8}.marquee-track{display:flex;width:max-content;animation:marquee 26s linear infinite}.marquee span{font-family:"Playfair Display",serif;font-size:clamp(36px,6vw,84px);padding:18px 30px;white-space:nowrap}.marquee-logo{height:clamp(72px,12vw,168px);width:auto;padding:18px 50px;object-fit:contain;filter:none}@keyframes marquee{to{transform:translateX(-50%)}}
+.marquee{border-block:1px solid var(--line);overflow:hidden;background:#3d3b3b;color:#f6f0e8}.marquee-track{display:flex;width:max-content;animation:marquee 26s linear infinite}.marquee span{font-family:'Space Grotesk',sans-serif;font-size:clamp(36px,6vw,84px);padding:18px 30px;white-space:nowrap}.marquee-logo{height:clamp(72px,12vw,168px);width:auto;padding:18px 50px;object-fit:contain;filter:none}@keyframes marquee{to{transform:translateX(-50%)}}
 
 
 
@@ -109,6 +109,7 @@ a{color:inherit;text-decoration:none} img{width:100%;height:100%;object-fit:cove
   font-size: 1.3rem; /* Smaller size */
   opacity: 0.7;        /* Subtle contrast */
   font-weight: 500;
+  color:var(--muted)
 }
 
 .project {
@@ -169,7 +170,7 @@ a{color:inherit;text-decoration:none} img{width:100%;height:100%;object-fit:cove
 }
 
 .project-title-link:hover {
-  color: #34a19c; /* Accent color on hover */
+  color: #916546; /* Accent color on hover */
   text-decoration: none;
   display: inline-block;
   transition: transform 0.25s ease, opacity 0.25s ease;
@@ -177,7 +178,7 @@ a{color:inherit;text-decoration:none} img{width:100%;height:100%;object-fit:cove
 
 /* Float effect on hover (shifts up slightly) */
 .project-title-link:hover {
-  color: #34a19c;
+  color: #8e6b56;
   text-decoration: none;
   transform: translateY(-3px);
   opacity: 0.85; /* Optional: gives a smooth visual response without color changes */
@@ -201,7 +202,7 @@ a{color:inherit;text-decoration:none} img{width:100%;height:100%;object-fit:cove
 .project li,
 .about p,
 .skills p {
-    color: #57514a;
+    color: #847f7a;
     font-size: 19px;
     line-height: 1.65;
 }
@@ -219,7 +220,7 @@ a{color:inherit;text-decoration:none} img{width:100%;height:100%;object-fit:cove
 
 .tags span {
     border: 1px solid var(--line);
-    background: rgba(255, 250, 243, 0.6);
+    background: rgba(0, 0, 0, 0.6);
     border-radius: 999px;
     padding: 9px 12px;
     font-size: 13px;
@@ -228,11 +229,17 @@ a{color:inherit;text-decoration:none} img{width:100%;height:100%;object-fit:cove
 
 .about {
     padding: clamp(32px, 6vw, 96px) clamp(18px, 4vw, 50px);
-    background: #f4e7da;
+    background: #b8b2ac;
     border-radius: 24px;
     margin: 48px auto;
     max-width: 1300px;
 }
+
+.about h2,              /* "Who Am I?" */
+.about-story h3 {       /* "About Me....." */
+    color: #1d1f1e;
+}
+
 .skills,
 .contact {
     padding: 96px 0;
@@ -258,10 +265,18 @@ a{color:inherit;text-decoration:none} img{width:100%;height:100%;object-fit:cove
 
 .contact-button {
     padding: 16px 24px;
-    background: #fffaf3;
+    background: #aeaba6;
     border: 1px solid var(--line);
     border-radius: 999px;
     transition: 0.2s ease;
+}
+
+.contact-button span:not(.icon) {
+    color: #143f3b;   /* email and "LinkedIn" text */
+}
+
+.contact-button span:not(.icon) {
+    color: #1f6f68;   /* email and "LinkedIn" text */
 }
 
 .contact-button:hover {
@@ -304,7 +319,7 @@ a{color:inherit;text-decoration:none} img{width:100%;height:100%;object-fit:cove
     gap: clamp(24px, 4vw, 48px);
     align-items: center;
     padding: 32px 0;
-    border-top: 2px solid #8ab3a3;
+    border-top: 2px solid #246e64;
 }
 
 .about-me {
@@ -356,7 +371,7 @@ a{color:inherit;text-decoration:none} img{width:100%;height:100%;object-fit:cove
 
 .tags span {
     border: 1px solid var(--line);
-    background: rgba(255, 250, 243, 0.6);
+    background: rgba(64, 62, 62, 0.6);
     border-radius: 999px;
     padding: 9px 12px;
     font-size: 13px;
