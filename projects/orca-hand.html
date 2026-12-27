@@ -250,16 +250,30 @@
     }
 
     .tendon-section .image-container img {
-    width: 90%;       /* smaller number = smaller pictures */
-    margin: 0 auto;   /* centres them in their column */
+      width: 90%;       /* smaller number = smaller pictures */
+      margin: 0 auto;   /* centres them in their column */
     }
 
     .tendon-section .image-container img + img {
-    margin-top: 10px; /* gap between the two */
+      margin-top: 10px; /* gap between the two */
     }
 
     .tendon-section .textbox-left {
-    padding-top: 30px;   /* bigger number = further down */
+      padding-top: 30px;   /* bigger number = further down */
+    }
+
+    .motion-section {
+      display: grid;
+      grid-template-columns: 0.7fr 1.6fr 0.7fr;
+      gap: 30px;
+      align-items: start;
+      border-top: 2px solid #8ab3a3;
+      padding-top: 30px;
+      padding-bottom: 30px;
+    } 
+
+    .motion-section .image-container {
+      padding-top: 40px;   /* bigger number = further down */
     }
 
     /* --- CONSOLIDATED MOBILE RESPONSIVENESS --- */
@@ -334,6 +348,14 @@
       .project-gallery img {
         height: auto;
       }
+
+      .motion-section {
+        grid-template-columns: 1fr;
+      }
+
+      .motion-section .image-container {
+        padding-top: 0;
+      }
     }
   </style>
 
@@ -400,6 +422,28 @@
         </p>   
             
         
+      </div>
+    </section>
+
+    <section class="motion-section reveal">
+      <div class="image-container">
+        <img src="../assets/orca-franca.jpeg" alt="ORCA hand mounted on a Franka robot arm">
+      </div>
+
+      <div class="textbox-left">
+        <h2>Motion Testing and Arm Integration</h2>
+        <p>Another task I took on for this project was designing and printing a mount for the orca hand
+          to integrate the hand with a Franka robot arm. The result is pictured to the left. On the right
+          you can see a clip of the hand during testing. An issue we encountered during testing was that
+          the motion of the hand was not as smooth as we had hoped. You can see the pinky and ring finger
+          of the hand lagging and falling during a cycle. Even through countless retensions of the cables
+          the issue persisted, which had me thinking about how the mechanical design of the hand could be
+          improved...
+        </p>
+      </div>
+
+      <div class="image-container">
+        <img src="../assets/orca.gif" alt="ORCA hand in motion">
       </div>
     </section>
 
