@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Automated Shuttle Feeder | Olivia Fan</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css" />
+
+  <style>
+    .project-page { max-width: 1180px; margin: 0 auto; padding: 80px 24px 120px; }
+    .project-page .section-kicker { color: #b07058; }
+    .back-link {
+      display: inline-block;
+      margin-bottom: 60px;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: .1em;
+      font-weight: 700;
+    }
+    .back-link:hover { color: var(--accent2); }
+
+    .header-with-gif { display: flex; align-items: center; gap: 70px; margin: 20px 0 30px; }
+    .header-with-gif h1 {
+      margin: 0 0 30px;
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(50px, 5vw, 75px);
+    }
+    .header-gif {
+      width: 350px;
+      height: auto;
+      border-radius: 16px;
+      display: block;
+      margin-left: 200px;       /* bigger number = further right */
+      align-self: flex-start;   /* line up with the top of the title area */
+      margin-top: -170px;        /* more negative = further up */
+    }
+
+    .overview-content { border-top: 2px solid #8ab3a3; padding: 30px 0; }
+    .overview-content h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: clamp(28px, 5vw, 36px);
+      margin: 0;
+      padding-top: 20px;   /* bigger number = further down */
+
+    }
+    .overview-content p { color: #7a7570; font-size: 19px; line-height: 1.7; }
+
+    .overview-content {
+        display: grid;
+        grid-template-columns: 0.6fr 1.4fr;   /* picture, text */
+        gap: 30px;
+        align-items: start;
+    }
+
+    .overview-content img {
+        width: 100%;
+        height: auto;
+        border-radius: 28px;
+    }
+
+    .feeding-section {
+        display: grid;
+        grid-template-columns: 1.3fr 0.7fr;   /* text, pictures */
+        gap: 30px;
+        align-items: start;
+        border-top: 2px solid #8ab3a3;
+        padding: 30px 0;
+    }
+
+    .feeding-section h2 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: clamp(28px, 5vw, 36px);
+        margin: 0;
+        padding-top: 40px;   /* bigger number = further down */
+    }
+
+    .feeding-section p {
+        color: #7a7570;
+        font-size: 19px;
+        line-height: 1.7;
+    }
+
+    .feeding-images {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 16px;
+    }
+
+    .feeding-images img {
+        width: 100%;
+        aspect-ratio: 1;        /* square small pictures */
+        object-fit: cover;
+        border-radius: 20px;
+    }
+
+    .feeding-images .large {
+        grid-column: 1 / -1;    /* spans both columns */
+        aspect-ratio: 4 / 3;
+    }
+
+    .launching-section {
+        display: grid;
+        grid-template-columns: 0.7fr 1.3fr; 
+        gap: 30px;
+        align-items: start;
+        border-top: 2px solid #8ab3a3;
+        padding: 40px 0;
+    }
+
+    .launching-images {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .launching-section img {
+        width: 100%;
+        height: auto;
+        border-radius: 28px;
+    }
+
+    .launching-section h2 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: clamp(28px, 5vw, 36px);
+        margin: 0;
+    }
+
+    .launching-section p {
+        color: #7a7570;
+        font-size: 19px;
+        line-height: 1.7;
+    }
+
+    @media (max-width: 820px) {
+      .project-page { padding-top: 50px; }
+      .header-with-gif { flex-direction: column; align-items: flex-start; gap: 15px; }
+      .header-gif { width: 100%; margin-left: 0; }
+
+      .overview-content { grid-template-columns: 1fr; }
+
+      .launching-section { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="site-header">
+    <a class="brand" href="../index.html" aria-label="Back to home">XF</a>
+
+    <nav>
+      <a href="../index.html">Home</a>
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#about">About</a>
+      <a href="../index.html#contact">Contact</a>
+    </nav>
+  </header>
+
+
+  <main class="project-page">
+
+    <a class="back-link" href="../index.html#work">← Back to Projects</a>
+
+    <div class="section-kicker">N°003 · Automation</div>
+
+    <div class="header-with-gif">
+      <h1>Automated<br>Shuttle Feeder</h1>
+      <img src="../assets/shuttle-launching.gif" alt="Automated badminton shuttle feeder prototype" class="header-gif">
+    </div>
+
+    <section class="overview-content">
+        <div>
+            <img src="../assets/project_10.jpeg" alt="Shuttle feeder overview">
+        </div>
+
+        <div>
+            <h2>Overview</h2>
+            <p>As an avid badminton player I thought it would be cool to make my own automated shuttle feeder
+                and so I started this fun summer project :)
+            </p>
+            <p>What does this machine do? With a press of a button, it launches 
+                shuttles for a programmed period of time. To do this, it must accomplish two subfunctions: feeding 
+                (releasing an individual shuttle from a stack) and launching (propelling the shuttle forward).
+            </p>
+            <p>The different parts of the machine are detailed in the sections below.</p>
+        </div>
+    </section>
+
+    <section class="feeding-section">
+        <div class="feeding-text">
+            <h2>Feeding Mechanism</h2>
+            <p>I had a lot of different ideas on how to feed the shuttles into the launcher and
+                ultimately decided on a simple but effective design.
+            </p>
+            <p> The mechanism uses an arm attached to a servo motor to push shuttles out of a tapered 
+                shuttle holder design. The shuttle is then directed into the launcher by a funnel-shaped guide.
+                The arm attachment, shuttle holder and guide were all designed in Solidworks and 3D printed.
+            </p>
+            <p>The mechanism and designed parts are pictured to the right.</p>
+        </div>
+
+        <div class="feeding-images">
+            <img src="../assets/shuttle-feeding.jpeg" alt="Shuttle feeding mechanism" class="large">
+            <img src="../assets/project_8.png" alt="Shuttle feeding detail">
+            <img src="../assets/project_9.png" alt="Shuttle feeding detail">
+        </div>
+    </section>
+
+    <section class="launching-section">
+        <div class="launching-images">
+            <img src="../assets/launching-closeup.gif" alt="Shuttle launching wheels">
+            <img src="../assets/feeder-electronics.png" alt="Shuttle launching assembly">
+        </div>
+        
+        <div>
+            <h2>Launching Mechanism</h2>
+            <p>The launching mechanism involves a set of wheels each attached to a 775 dc motor spinning in opposite
+                directions at high speeds. When the shuttle passes in between the wheels, it is launched forwards and
+                up. The wheels were 3D printed and I applied a layer of silicon to the surface to increase friction 
+                and grip on the shuttle.
+            </p>
+            <p>One issue I encountered was the misalignment of the wheels on their axes. The axes of the wheels were
+                connected to the motors via a shaft coupler, which had some difficulty holding the axes in line as the
+                sets screws were not very secure. This caused the wheels to spin off-center (this can be seen in the clip
+                to the left) which created vibrations in the whole machine. This resulted in inconsistent feeding performance.
+                 If I were to redo this project, I would create a design which could bypass the use of a shaft coupler.
+            </p>
+            <p>The electronic components are contained within the housing shown in the bottom picture. All motors and
+                motor drivers are controlled by an Arduino microcontroller and the whole system is powered by a 12v
+                battery. Something else I would change if I were to redo this project is the housing design. I opted
+                for a plastic housing which was the most cost-effective option, but it did not provide any resistance to 
+                the vibrations caused by the misaligned wheels. I would redesign the housing to be made of a more rigid
+                material such as wood.
+            </p>
+        </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>© 2026 Olivia Fan</span>
+    <a href="../index.html#top">Back to top ↑</a>
+  </footer>
+
+</body>
+</html>
